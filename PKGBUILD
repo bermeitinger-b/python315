@@ -2,8 +2,8 @@
 
 shopt -s extglob
 
-pkgname=python314
-pkgver=3.14.2
+pkgname=python315
+pkgver=3.15.0a3
 pkgrel=1
 _pybasever=${pkgver%.*}
 _pymajver=${_pybasever%.*}
@@ -47,8 +47,8 @@ options=(!emptydirs)
 source=(
   "https://www.python.org/ftp/python/${_pyurlversion}/Python-${pkgver}.tar.xz"{,.sigstore}
   EXTERNALLY-MANAGED)
-md5sums=('19a31b2838db3b53f9f2db8782bf8773'
-         '89ece9a09242e11ef84876b2779f9713'
+md5sums=('d6ee7c74b9618520e88ec175f5539623'
+         'e62f711af558c2267992de40330a97a9'
          '7d2680a8ab9c9fa233deb71378d5a654')
 
 verify() {

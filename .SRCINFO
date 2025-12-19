@@ -1,6 +1,6 @@
 pkgbase = python314
 	pkgdesc = The Python programming language (3.15)
-	pkgver = 3.14.2
+	pkgver = 3.15.0a3
 	pkgrel = 1
 	url = https://www.python.org/
 	arch = x86_64
@@ -28,11 +28,11 @@ pkgbase = python314
 	optdepends = tk: for tkinter
 	optdepends = xz: for lzma
 	options = !emptydirs
-	source = https://www.python.org/ftp/python/3.14.2/Python-3.14.2.tar.xz
-	source = https://www.python.org/ftp/python/3.14.2/Python-3.14.2.tar.xz.sigstore
+	source = https://www.python.org/ftp/python/3.15.0/Python-3.15.0a3.tar.xz
+	source = https://www.python.org/ftp/python/3.15.0/Python-3.15.0a3.tar.xz.sigstore
 	source = EXTERNALLY-MANAGED
-	md5sums = 19a31b2838db3b53f9f2db8782bf8773
-	md5sums = 89ece9a09242e11ef84876b2779f9713
+	md5sums = d6ee7c74b9618520e88ec175f5539623
+	md5sums = e62f711af558c2267992de40330a97a9
 	md5sums = 7d2680a8ab9c9fa233deb71378d5a654
 
 pkgname = python314
